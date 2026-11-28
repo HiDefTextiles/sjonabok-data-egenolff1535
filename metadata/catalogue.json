@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-egenolff1535",
+  "source_url": "https://archive.org/details/Egenolff1535ModelbuchAllerMET",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Modelbuch aller Art Nehens vn Stickens",
+    "accessionNumber": "33.69(1-27)",
+    "objectDate": "1535",
+    "medium": "Woodcut",
+    "dimensions": "Overall: 7 5/16 x 5 5/16 in. (18.5 x 13.5 cm)",
+    "creditLine": "Harris Brisbane Dick Fund, 1933",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "constituents": [
+      {
+        "constituentID": 73433,
+        "role": "Publisher",
+        "name": "Christian Egenolff",
+        "constituentULAN_URL": "",
+        "constituentWikidata_URL": "",
+        "gender": ""
+      }
+    ],
+    "isPublicDomain": true
+  },
+  "overview": {
+    "catalogue_note": "two white-line counted plates; the other bands are interlace and scrollwork drawn freely; the last leaves are a model sheet of animals and birds"
+  },
+  "provenance": [
+    {
+      "entry_as_listed": "Edward Arnold (British); Sotheby's, London(Library of Edward Arnold, May 7, 1929, lot 280B); Vendor: Bernard Quaritch, Ltd. (British)",
+      "source_url": "https://www.metmuseum.org/art/collection/search/349190"
+    }
+  ],
+  "exhibition_history": [
+    {
+      "entry_as_listed": "New York. The Metropolitan Museum of Art. \"Early Pattern Books, Lace, Embroidery, and Woven Textiles,\" March 15–May 30, 1938.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/349190"
+    },
+    {
+      "entry_as_listed": "New York. The Metropolitan Museum of Art. \"Fashion and Virtue: Textile Patterns and the Print Revolution, 1520–1620,\" October 20, 2015–January 10, 2016.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/349190"
+    }
+  ],
+  "catalogue_raisonne": [
+    {
+      "entry_as_listed": "Lotz 13a",
+      "source_url": "https://www.metmuseum.org/art/collection/search/349190"
+    }
+  ],
+  "references": [
+    {
+      "citation_as_listed": "Andrew W. Arnold A Catalogue of the Library Formed by Edward Arnold. 1921, cat. no. 680, p. 54.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/349190",
+      "title": "A Catalogue of the Library Formed by Edward Arnold",
+      "author_as_listed": "Andrew W. Arnold",
+      "links": []
+    },
+    {
+      "citation_as_listed": "Sotheby's, London Catalogue of the Valuable Library...Formed by the Late Edward Arnold, Esq., of The Grove, Dorking...Sold by Order of Andrew W. Arnold, Esq. Sale cat. May 6-8, 1929, lot 280B, p. 41 (Lace Books, Second Day, May 7).",
+      "source_url": "https://www.metmuseum.org/art/collection/search/349190",
+      "title": "Catalogue of the Valuable Library...Formed by the Late Edward Arnold, Esq., of The Grove, Dorking...Sold by Order of Andrew W. Arnold, Esq.",
+      "author_as_listed": "Sotheby's, London",
+      "links": []
+    },
+    {
+      "citation_as_listed": "Arthur Lotz Bibliographie der Modelbücher Beschreibendes Verzeichnis der Stick und Spitzenmusterbücher des 16. und 17. Jahrhunderts. Stuttgart and London, 1963, cat. no. 13a, 58-61.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/349190",
+      "title": "Bibliographie der Modelbücher",
+      "author_as_listed": "Arthur Lotz",
+      "links": []
+    }
+  ],
+  "linked_records": [
+    {
+      "url": "https://archive.org/metadata/Egenolff1535ModelbuchAllerMET",
+      "role": "Internet Archive item metadata",
+      "item_id": "Egenolff1535ModelbuchAllerMET"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/349190",
+      "role": "Museum object record",
+      "object_id": 349190
+    },
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/349190",
+      "role": "Museum object API"
+    }
+  ],
+  "access_notes": [],
+  "dataset_catalogue": {
+    "code": "egenolff1535",
+    "title": "Modelbuch aller art nehens und stickens",
+    "author": "",
+    "publisher": "Christian Egenolff",
+    "place": "Frankfurt am Main",
+    "country": "Germany",
+    "year": "1535",
+    "year_note": "first edition 1527/1533",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "The Metropolitan Museum of Art",
+    "holder_place": "New York",
+    "accession": "",
+    "record_url": "https://archive.org/details/Egenolff1535ModelbuchAllerMET",
+    "rights": "Public Domain",
+    "rights_source": "Met Open Access scans on archive.org (CC0)",
+    "images": "28",
+    "chart_plates": "",
+    "notes": "two white-line counted plates; the other bands are interlace and scrollwork drawn freely; the last leaves are a model sheet of animals and birds",
+    "lat": "50.1109",
+    "lon": "8.6821",
+    "status": "partly digitised (2 charts)",
+    "first_edition": "1533",
+    "copied_from": "",
+    "copied_note": ""
+  },
+  "section_status": {
+    "provenance": "recorded",
+    "exhibition_history": "recorded",
+    "catalogue_raisonne": "recorded",
+    "references": "recorded"
+  }
+}

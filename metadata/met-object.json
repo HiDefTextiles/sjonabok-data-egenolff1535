@@ -1,0 +1,83 @@
+{
+  "objectID": 349190,
+  "isHighlight": false,
+  "accessionNumber": "33.69(1-27)",
+  "accessionYear": "1933",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP354713.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP354713.jpg",
+  "additionalImages": [],
+  "constituents": [
+    {
+      "constituentID": 73433,
+      "role": "Publisher",
+      "name": "Christian Egenolff",
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": ""
+    }
+  ],
+  "department": "Drawings and Prints",
+  "objectName": "Books Prints Ornament & Architecture",
+  "title": "Modelbuch aller Art Nehens vn Stickens",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Publisher",
+  "artistPrefix": "",
+  "artistDisplayName": "Christian Egenolff",
+  "artistDisplayBio": "German, Hadamar 1502–1555 Frankfurt",
+  "artistSuffix": "",
+  "artistAlphaSort": "Egenolff, Christian",
+  "artistNationality": "German",
+  "artistBeginDate": "1502",
+  "artistEndDate": "1555",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "1535",
+  "objectBeginDate": 1535,
+  "objectEndDate": 1535,
+  "medium": "Woodcut",
+  "dimensions": "Overall: 7 5/16 x 5 5/16 in. (18.5 x 13.5 cm)",
+  "measurements": [
+    {
+      "elementName": "Overall",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 18.5,
+        "Width": 13.5
+      }
+    }
+  ],
+  "creditLine": "Harris Brisbane Dick Fund, 1933",
+  "geographyType": "Published in",
+  "city": "Frankfurt am Main",
+  "state": "",
+  "county": "",
+  "country": "Germany",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Books",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/349190",
+  "tags": [
+    {
+      "term": "Birds",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+    }
+  ],
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}
